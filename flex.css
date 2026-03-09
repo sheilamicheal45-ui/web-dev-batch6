@@ -1,0 +1,48 @@
+#flex-container{
+    width: 100vw; 
+    height: 100vh;
+    display: flex;
+    gap: 10px;
+    /* flex-direction: column;  */
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#box1{ 
+    width: 10rem;
+    height: 10rem;
+    background-color: blue;
+    transition: all 0.5s ease-in-out;
+    transform: translate(200px 200px);
+    flex-grow: 1;
+}
+
+
+
+#box2{
+    width: 10rem;
+    height: 10rem;
+    background-color: darkmagenta;
+    transition: all 0.5s ease-in-out;
+    flex-shrink: 3;
+    align-self: flex-start;
+
+}
+
+
+#box3{
+    width: 10rem;
+    height: 10rem;
+    background-color: chartreuse;transition: all 0.5s ease-in-out
+}
+
+#box4{
+    width: 10rem;
+    height: 10rem;
+    background-color: gold;
+    transition: all 0.5s ease-in-out;
+}
+
+

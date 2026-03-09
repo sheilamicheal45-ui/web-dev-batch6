@@ -1,0 +1,45 @@
+#box1{ 
+    width: 20rem;
+    height: 20rem;
+    background-color: blue;
+    transition: all 0.5s ease-in-out;
+    transform: translate(200px 200px);
+}
+
+#box1:hover{
+    background-color: darkgreen;
+    transform: translateX(200px);
+}
+
+#box2{
+    width: 20rem;
+    height: 20rem;
+    background-color: darkmagenta;
+    transition: all 0.5s ease-in-out;
+
+}
+#box2:hover{
+    background-color: red;
+    transform: rotateY('180deg');
+}
+#box3{
+    width: 20rem;
+    height: 20rem;
+    background-color: chartreuse;
+    transition: all 0.5s ease-in-out;
+}
+#box3:hover{
+    background-color: cornflowerblue;
+    transform: scale(0.30);
+}
+#box4{
+    width: 20rem;
+    height: 20rem;
+    background-color: gold;
+    transition: all 0.5s ease-in-out;
+}
+
+#box4:hover{
+    background-color: black;
+    transform: skew(20deg);
+}

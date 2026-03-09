@@ -1,0 +1,42 @@
+
+#grid-container{
+    display: grid;
+    grid-template-columns: repeat( 2,1fr);
+    width: 100vw;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+#box1{ 
+    width: 10rem;
+    height: 10rem;
+    background-color: blue;
+    transition: all 0.5s ease-in-out;
+    transform: translate(200px 200px);
+
+}
+
+
+
+#box2{
+    width: 10rem;
+    height: 10rem;
+    background-color: darkmagenta;
+    transition: all 0.5s ease-in-out;
+
+
+}
+
+
+#box3{
+    width: 10rem;
+    height: 10rem;
+    background-color: chartreuse;transition: all 0.5s ease-in-out
+}
+#box4{
+    width: 10rem;
+    height: 10rem;
+    background-color: gold;
+    transition: all 0.5s ease-in-out;
+}
